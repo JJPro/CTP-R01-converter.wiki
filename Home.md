@@ -1,4 +1,3 @@
-# Aqara Magic Cube T1 Pro External Converter 
 [![Sponsor](https://img.shields.io/badge/Sponsor-ko--fi-ff5e5b)](https://ko-fi.com/jjpro)
 [![Sponsor](https://img.shields.io/badge/Sponsor-patreon-brightgreen)](https://patreon.com/jjpro)
 
@@ -52,7 +51,7 @@ PRs:
   Brilliant! No need to touch z2m frontend for toggling modes. 
 
   ![node-RED mode toggle](assets/nodered__mode_toggle_v4.png)
-- [Check out all my flows](demos-and-flows)
+- [Check out all my flows](Demos-%26-My-Flows)
 
 
 ## SUPPORT MY WORK

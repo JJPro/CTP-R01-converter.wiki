@@ -4,8 +4,8 @@
 ## General
 
 - [Home](Home)
-- [Actions and Payloads](supported-actions.md)
-- [Demo & Flows for Inspiration](demos-and-flows)
+- [Actions and Payloads](Supported%20Actions)
+- [Demo & Flows for Inspiration](Demos-%26-My-Flows)
 
 ## How Things Work
 
@@ -13,8 +13,8 @@
 
 ## Q&A
 
-- [Q&A](QA)
+- [Q&A](Q&A)
 
 ## Needs Help
 
-- [Potential Issues of Concern](concern)
+- [Potential Issues of Concern](Potential%20Issues%20of%20Concern)
