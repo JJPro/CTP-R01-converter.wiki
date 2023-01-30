@@ -10,14 +10,14 @@
 
 ## My Node-RED flows - inspirations to create your own awesome automations
 
-- *throw* is a perfect trigger for toggling between modes. 
+- *throw* is a perfect trigger for toggling between modes. ([flow export](snippets/flow1.json))
 
   With one *throw*, it initiates the mode switch command, and makes the cube respond to it at the same time. 
 
   Brilliant! No need to touch z2m frontend for switching modes. 
 
   ![node-RED mode toggle](assets/nodered__mode_toggle_v4.png)
-- homeoffice: 
+- homeoffice: ([flow export](snippets/flow2.json))
   - *rotate* - adjust monitor lightstrip brightness 
   - *flip90* - change lightstrip color 
   - *flip180* - toggle lightstrip on/off 
