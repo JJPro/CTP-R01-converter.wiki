@@ -13,7 +13,7 @@ Now onto the `throw`.
 1. `genMultistateInput` reports the `throw` action 
 2. `aqaraOpple` reports `dataObject247`, indicating it is now accepting commands
 
-BTW, The two reports come in order as listed. Therefore, `throw` is a [perfect candidate action to automate mode toggle](https://github.com/JJPro/CTP-R01-converter#my-node-red-flows---inspirations-to-create-your-own-awesome-automations). The callback is scheduled  (in 1), then immediately gets executed (in 2). 
+BTW, The two reports come in order as listed. Therefore, `throw` is a [perfect candidate action to automate mode toggle](Demos-&-My-Flows#my-node-red-flows---inspirations-to-create-your-own-awesome-automations). The callback is scheduled  (in 1), then immediately gets executed (in 2). 
 
 Of course you are free to use `throw` for any other automations. When `dataObject247` message comes in, the system won't do anything if there's no callback scheduled. So there's no conflicts with "internal" uses. 
 
